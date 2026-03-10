@@ -1,0 +1,315 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+ 
+#header1{
+    font-size: 30px;
+    background-color: white;
+    padding: 10px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+#header2{
+    min-width: 100%;
+    height: 7vh;
+    background-color: orangered;
+    font-size: 1.2em;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: white;
+}
+p{
+    font-size: 20px;
+    color: black;
+}
+#a{
+color: white;   
+}
+#a2{
+    margin-top: -20px;
+float: right;
+border-radius: 5px;
+background-color: blue;
+color: white;
+padding: 8px 15px;
+text-align: center;	
+text-decoration: none;
+box-shadow: 2px 2px 5px black;
+}
+
+#box1{
+    margin-bottom: 20px;
+    box-sizing: border-box;
+    width: 50%;
+    height: 42.5vh;
+    padding: 25px;
+    font-size: 3.5em;
+    padding-left: 80px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+#box2{
+    font-size: 0.5em;
+    margin-top: 30px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+#box3{
+width: 50%;
+margin-left: 630px;
+margin-top: -350px;
+}
+
+#box4{
+    width: 100%;
+    min-height: 100vh;
+    background-color: dodgerblue;
+/* margin-top: 10px; */
+}
+
+#text1{
+    font-size: 2em;
+    color: white;
+    padding: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+#box5{
+    display: flex;
+    flex-direction: row;
+
+}
+#firstflex-item{
+    width: 25%;
+    height: 500px;
+    margin: 15px;
+    background-color: white;
+    padding: 10px;
+    box-sizing: border-box;
+    box-shadow: 0 0 10px;
+    flex-direction: row;
+    align-content: space-around;
+    }
+    #hone{
+        margin: 10px;
+        font-size: 2em;
+        font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+    #text2{
+        margin: 10px;
+        font-size: 1em;
+        font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+    #arrow{
+        margin:  170px 0 0 250px;
+    
+    }
+    #arrow2{
+        margin:  130px 0 0 250px;
+    
+    }
+    #arrow3{
+        margin:  120px 0 0 250px;
+    
+    }
+
+
+    #secondflex-item{
+        width: 25%;
+        height: 500px;
+        margin: 15px;
+        padding: 10px;
+        background-color: white;
+        box-sizing: border-box;
+        box-shadow: 0 0 10px;
+        flex-direction: row;
+        align-content: space-around;
+        }
+      
+
+#thirdflex-item{
+width: 25%;
+height: 500px;
+margin: 15px;
+padding: 10px;
+background-color: white;
+box-sizing: border-box;
+box-shadow: 0 0 10px;
+flex-direction: row;
+align-content: space-around;
+}
+
+#fourthflex-item{
+    width: 25%;
+    height: 500px;
+    margin: 15px;
+    background-color: white;
+    box-sizing: border-box;
+    box-shadow: 0 0 10px;
+    flex-direction: row;
+    align-content: space-around;
+    }
+ 
+    #fifthflex-item{
+        height: 500px;
+        width: 23%;
+        margin: 15px;
+        padding: 10px;
+        background-color: white;
+        box-sizing: border-box;
+        box-shadow: 0 0 10px;
+        flex-direction: row;
+        align-content: space-around;
+        }
+  
+
+        #sixthflex-item{
+            width: 23%;
+            height: 500px;
+            margin: 15px;
+            padding: 10px;
+            background-color: white;
+            box-sizing: border-box;
+            box-shadow: 0 0 10px;
+            flex-direction: row;
+            align-content: space-around;
+            }
+         
+
+            #box6{
+                display: flex;
+                flex-direction: row;
+            }
+
+
+ #instructor1{
+    min-height: 20vh;
+    width: 90%;
+    display: flex;
+    background-color: rgb(233, 233, 233);
+    box-shadow: 0 0 10px;
+    margin: 30px;
+}  
+ #instructorj{
+    width: 75%;
+    font-size: 1.2em;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin-left: 210px;
+    margin-top: 20px;
+    position: absolute;
+    border-bottom: 1px solid black;
+    text-align: left;
+}  
+#insj{
+margin-left: 10px;
+flex-direction: row;
+font-size: 0.8em;
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+margin-top: 80px;
+position: relative;
+}       
+
+#text3{
+    font-size: 1.3em;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+#box7{
+    display: flex;
+    flex-direction: row;
+}
+
+
+#yellow{
+    width: 25%;
+    height: 150px;
+    margin: 30px;
+    padding: 20px;
+    background-color: rgb(240, 240, 240);
+    box-sizing: border-box;
+    box-shadow: 0 0 10px;
+    flex-direction: row;
+    align-content: space-around;
+}
+#blue{
+    width: 25%;
+    height: 150px;
+    margin: 30px;
+    padding: 20px;
+    background-color: rgb(240, 240, 240);
+    box-sizing: border-box;
+    box-shadow: 0 0 10px;
+    flex-direction: row;
+    align-content: space-around;
+
+}
+#purple{
+    width: 25%;
+    height: 150px;
+    margin: 30px;
+    padding: 20px;
+    background-color: rgb(240, 240, 240);
+    box-sizing: border-box;
+    box-shadow: 0 0 10px;
+    flex-direction: row;
+    align-content: space-around;
+}
+#orange{
+    width: 25%;
+    height: 150px;
+    margin: 30px;
+    padding: 20px;
+    background-color: rgb(240, 240, 240);
+    box-sizing: border-box;
+    box-shadow: 0 0 10px;
+    flex-direction: row;
+    align-content: space-around;
+}
+#add{
+    width: 97.2%;
+    height: 40px;
+    padding: 20px;
+    background-color:rgb(240, 240,240);
+    font-size: 2em;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    box-shadow: 0 0 5px;
+}
+#container{
+width: 100%;
+min-height: 300px;
+background-color: rgb(240, 240, 240);
+display: flex;
+}
+#img1{
+    width: 25%;
+    height: 150px;
+    margin: 30px;
+    padding: 20px;
+    background-color: rgb(240, 240, 240);
+    flex-direction: row;
+    align-content: space-around;
+    text-align: center;
+}
+#img2{
+    width: 25%;
+    height: 150px;
+    margin: 30px;
+    padding: 20px;
+    background-color: rgb(240, 240, 240);
+    flex-direction: row;
+    align-content: space-around;
+    text-align: center;
+}
+#img3{
+    width: 25%;
+    height: 150px;
+    margin: 30px;
+    padding: 20px;
+    background-color: rgb(240, 240, 240);
+    flex-direction: row;
+    align-content: space-around;
+    text-align: center;
+}
+
+
+
+
+
+
